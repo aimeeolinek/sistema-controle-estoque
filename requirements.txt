@@ -1,0 +1,4 @@
+# Este projeto utiliza apenas bibliotecas padrão do Python
+# Não há dependências externas necessárias
+
+python>=3.8

@@ -1,0 +1,22 @@
+# Ignorar arquivos compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar arquivos de configuração locais
+*.env
+
+# Ignorar arquivos de log
+*.log
+
+# Ignorar arquivos de dados gerados pelo sistema
+data/*.json
+
+# Ignorar arquivos de backup
+*.bak
+*.swp
+
+# Ignorar diretórios de IDEs
+.vscode/
+.idea/
